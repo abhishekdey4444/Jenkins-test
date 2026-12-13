@@ -6,7 +6,7 @@ stage('Production Approval') {
             emailext(
                 subject: "Approval Required: ${env.JOB_NAME} #${env.BUILD_NUMBER}",
                 body: "Approve or abort here: ${env.BUILD_URL}input/",
-                to: "devops-leads@example.com"
+                to: "abhishekdey4444@gmail.com"
             )
 
             // Wait for authorized approval and record who approved it
@@ -22,4 +22,4 @@ stage('Production Approval') {
         }
     }
 }
-}
+
