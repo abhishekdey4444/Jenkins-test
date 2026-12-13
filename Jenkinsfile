@@ -1,11 +1,3 @@
-
-pipeline {
-    agent any
-
-    triggers {
-        githubPush()
-    }
-
 stage('Production Approval') {
     agent none
     steps {
